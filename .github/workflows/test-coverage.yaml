@@ -38,5 +38,3 @@ jobs:
         CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
         run: covr::codecov(quiet = FALSE)
         shell: Rscript {0}
-
-        - name: Test coverage
