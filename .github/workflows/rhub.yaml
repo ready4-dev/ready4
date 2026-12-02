@@ -56,6 +56,13 @@ jobs:
         with:
           token: ${{ secrets.RHUB_TOKEN }}
           job-config: ${{ matrix.config.job-config }}
+      - name: Build dependencies from source (containers)
+        env:
+          RHUB_RPROFILE: ${{ runner.temp }}/rhub-Rprofile.site
+        run: |
+          printf 'options(pkg.platforms = "source")\n' > "$RHUB_RPROFILE"
+          echo "R_PROFILE=$RHUB_RPROFILE" >> "$GITHUB_ENV"
+          echo "PKG_PLATFORMS=source" >> "$GITHUB_ENV"
       - uses: r-hub/actions/setup-deps@v1
         with:
           token: ${{ secrets.RHUB_TOKEN }}
