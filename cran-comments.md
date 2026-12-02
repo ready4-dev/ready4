@@ -5,6 +5,7 @@
 * macos-26 on GitHub (R-hub action at https://github.com/ready4-dev/ready4/actions/runs/46850486406/job/143353718777)
 * macos-latest on GitHub (R-hub action at https://github.com/ready4-dev/ready4/actions/runs/46850486406/job/143353718763)
 * windows-latest on Github (R-hub action at https://github.com/ready4-dev/ready4/actions/runs/46850486406/job/143353718999) 
+* windows (mingw32) on win-builder (https://win-builder.r-project.org/GE1xzMcm5W5l/)
 
 ## R CMD check results
 
