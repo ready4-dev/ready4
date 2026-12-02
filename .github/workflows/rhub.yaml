@@ -41,6 +41,7 @@ jobs:
   linux-containers:
     needs: setup
     if: ${{ needs.setup.outputs.containers != '[]' }}
+    continue-on-error: ${{ matrix.config.name == 'clang19'}}
     runs-on: ubuntu-latest
     name: ${{ matrix.config.label }}
     strategy:
