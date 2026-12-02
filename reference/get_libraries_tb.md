@@ -32,17 +32,11 @@ Libraries (a tibble)
 
 ``` r
 get_libraries_tb("ready4-dev/ready4")
-#> # A tibble: 8 × 14
-#>   pt_ns_chr  Type       Section Link  Library Vignettes Reference Vignettes_URLs
-#>   <chr>      <chr>      <chr>   <chr> <chr>   <list>    <list>    <list>        
-#> 1 ready4show Authoring… Framew… http… "<a hr… <chr [1]> <int [2]> <chr [1]>     
-#> 2 ready4use  Authoring… Framew… http… "<a hr… <chr [4]> <int [2]> <chr [4]>     
-#> 3 ready4     Foundation Framew… http… "<a hr… <chr [7]> <int [2]> <chr [7]>     
-#> 4 scorz      Descripti… People  http… "<a hr… <chr [2]> <int [2]> <chr [2]>     
-#> 5 youthvars  Descripti… People  http… "<a hr… <chr [2]> <int [2]> <chr [2]>     
-#> 6 replica    Modelling… People  http… "<a hr… <chr [4]> <int [2]> <chr [4]>     
-#> 7 mimic      Modelling… Progra… http… "<a hr… <chr [1]> <int [1]> <chr [1]>     
-#> 8 serious    Modelling… Progra… http… "<a hr… <chr [1]> <int [1]> <chr [1]>     
-#> # ℹ 6 more variables: Citation <chr>, manual_urls_ls <list>,
-#> #   code_urls_ls <list>, Authors <chr>, Title <chr>, DOI_chr <chr>
+#> ! Cannot access release data for repo "ready4-dev/ready4".
+#> Check that you have provided a `.token` and that the repo is correctly
+#> specified.
+#> GitHub API error (403): API rate limit exceeded for 3.42.157.132. (But here's
+#> the good news: Authenticated requests get a higher rate limit. Check out the
+#> documentation for more details.)
+#> NULL
 ```
