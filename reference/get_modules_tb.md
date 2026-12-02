@@ -32,11 +32,15 @@ Modules (a tibble)
 
 ``` r
 get_modules_tb("ready4-dev/ready4")
-#> ! Cannot access release data for repo "ready4-dev/ready4".
-#> Check that you have provided a `.token` and that the repo is correctly
-#> specified.
-#> GitHub API error (403): API rate limit exceeded for 3.42.157.132. (But here's
-#> the good news: Authenticated requests get a higher rate limit. Check out the
-#> documentation for more details.)
-#> NULL
+#> # A tibble: 8 × 5
+#>   Class     Description                           Library Examples old_class_lgl
+#>   <list>    <chr>                                 <chr>   <list>   <lgl>        
+#> 1 <chr [1]> An S4 class for assigning attributes… "<a hr… <chr>    FALSE        
+#> 2 <chr [1]> Coordinates the generation of synthe… "<a hr… <chr>    FALSE        
+#> 3 <chr [1]> Represents a household structure use… "<a hr… <chr>    FALSE        
+#> 4 <chr [1]> A dataset and metadata to support im… "<a hr… <chr>    FALSE        
+#> 5 <chr [1]> A dataset and metadata to support im… "<a hr… <chr>    FALSE        
+#> 6 <chr [1]> A dataset and metadata to support im… "<a hr… <chr>    FALSE        
+#> 7 <chr [1]> A dataset and metadata to support im… "<a hr… <chr>    FALSE        
+#> 8 <chr [1]> A dataset to be scored, its associat… "<a hr… <chr>    FALSE        
 ```

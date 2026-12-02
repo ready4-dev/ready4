@@ -64,7 +64,7 @@
 
 
 
-
+<script src="V_02_files/kePrint-0.0.1/kePrint.js"></script><link href="V_02_files/lightable-0.0.1/lightable.css" rel="stylesheet">
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
       <img src="../logo.png" class="logo" alt=""><h1>Apply Model Modules Using A Simple And Consistent Syntax</h1>
@@ -106,12 +106,7 @@ repository in which a dataset of readyforwhatsnext module libraries is
 stored.</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">x</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/get_methods_tb.html">get_methods_tb</a></span><span class="op">(</span>gh_repo_1L_chr <span class="op">=</span> <span class="st">"ready4-dev/ready4"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #BBBB00;">!</span> Cannot access release data for repo <span style="color: #0000BB;">"ready4-dev/ready4"</span>.</span></span>
-<span><span class="co">## Check that you have provided a `.token` and that the repo is correctly</span></span>
-<span><span class="co">## specified.</span></span>
-<span><span class="co">## GitHub API error (403): API rate limit exceeded for 3.42.157.132. (But here's</span></span>
-<span><span class="co">## the good news: Authenticated requests get a higher rate limit. Check out the</span></span>
-<span><span class="co">## documentation for more details.)</span></span></code></pre>
+<pre><code><span><span class="co">## ⠙ 10 items, page 1 | 3ms</span></span></code></pre>
 <div class="section level3">
 <h3 id="core-commands">Core commands<a class="anchor" aria-label="anchor" href="#core-commands"></a>
 </h3>
@@ -123,14 +118,238 @@ the use of each command can be displayed using the
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/print_methods.html">print_methods</a></span><span class="op">(</span><span class="va">x</span>,</span>
 <span>              return_1L_chr <span class="op">=</span> <span class="st">"core"</span>,</span>
 <span>              scroll_width_1L_chr <span class="op">=</span> <span class="st">"100%"</span><span class="op">)</span> </span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #BBBB00;">!</span> Cannot access release data for repo <span style="color: #0000BB;">"ready4-dev/ready4"</span>.</span></span>
-<span><span class="co">## Check that you have provided a `.token` and that the repo is correctly</span></span>
-<span><span class="co">## specified.</span></span>
-<span><span class="co">## GitHub API error (403): API rate limit exceeded for 3.42.157.132. (But here's</span></span>
-<span><span class="co">## the good news: Authenticated requests get a higher rate limit. Check out the</span></span>
-<span><span class="co">## documentation for more details.)</span></span></code></pre>
-<pre><code><span><span class="co">## methods_tb is NULL</span></span></code></pre>
-<pre><code><span><span class="co">## NULL</span></span></code></pre>
+<div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
+<table class="table table table-hover table-condensed" style="margin-left: auto; margin-right: auto;">
+<thead><tr>
+<th style="text-align:left;">
+Method
+</th>
+<th style="text-align:left;">
+Purpose
+</th>
+<th style="text-align:left;">
+Examples
+</th>
+</tr></thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/author-methods.html">
+author </a>
+</td>
+<td style="text-align:left;">
+Create and save reusable artefacts
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/characterize-methods.html">
+characterize </a>
+</td>
+<td style="text-align:left;">
+Generate descriptive summaries
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/depict-methods.html">
+depict </a>
+</td>
+<td style="text-align:left;">
+Visualise object features
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html" class="external-link">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html" class="external-link">14</a>
+,
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" class="external-link">16</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_02.html" class="external-link">18</a>
+,
+<a href="https://ready4-dev.github.io/replica/articles/V_04.html" class="external-link">20</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/enhance-methods.html">
+enhance </a>
+</td>
+<td style="text-align:left;">
+Extend an object’s structure
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/replica/articles/V_02.html" class="external-link">18</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_03.html" class="external-link">19</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_04.html" class="external-link">20</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/exhibit-methods.html">
+exhibit </a>
+</td>
+<td style="text-align:left;">
+Display object contents
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4use/articles/V_02.html">3</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html" class="external-link">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html" class="external-link">14</a>
+,
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" class="external-link">16</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/ingest-methods.html">
+ingest </a>
+</td>
+<td style="text-align:left;">
+Import external data
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4use/articles/V_01.html">2</a>
+,
+<a href="https://ready4-dev.github.io/ready4use/articles/V_02.html">3</a>
+,
+<a href="https://ready4-dev.github.io/ready4use/articles/V_03.html">4</a>
+,
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html" class="external-link">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html" class="external-link">14</a>
+,
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" class="external-link">16</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/investigate-methods.html">
+investigate </a>
+</td>
+<td style="text-align:left;">
+Investigate inverse problems
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/manufacture-methods.html">
+manufacture </a>
+</td>
+<td style="text-align:left;">
+Create a derived object
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/replica/articles/V_03.html" class="external-link">19</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/metamorphose-methods.html">
+metamorphose </a>
+</td>
+<td style="text-align:left;">
+Transform a Ready4 object into another Ready4 object
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/procure-methods.html">
+procure </a>
+</td>
+<td style="text-align:left;">
+Retrieve information from an object
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/replica/articles/V_02.html" class="external-link">18</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_03.html" class="external-link">19</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_04.html" class="external-link">20</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/prognosticate-methods.html">
+prognosticate </a>
+</td>
+<td style="text-align:left;">
+Generate predictions
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/ratify-methods.html">
+ratify </a>
+</td>
+<td style="text-align:left;">
+Validate and reconcile object contents
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" class="external-link">16</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_02.html" class="external-link">18</a>
+,
+<a href="https://ready4-dev.github.io/replica/articles/V_04.html" class="external-link">20</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/reckon-methods.html">
+reckon </a>
+</td>
+<td style="text-align:left;">
+Compute derived quantities
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/renew-methods.html">
+renew </a>
+</td>
+<td style="text-align:left;">
+Update object contents
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4use/articles/V_01.html">2</a>
+,
+<a href="https://ready4-dev.github.io/ready4use/articles/V_02.html">3</a>
+,
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html" class="external-link">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html" class="external-link">14</a>
+,
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" class="external-link">16</a>,
+<a href="https://ready4-dev.github.io/replica/articles/V_03.html" class="external-link">19</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/share-methods.html">
+share </a>
+</td>
+<td style="text-align:left;">
+Share data or outputs
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4use/articles/V_01.html">2</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html" class="external-link">13</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_02.html" class="external-link">14</a>
+,
+<a href="https://ready4-dev.github.io/youthvars/articles/V_02.html" class="external-link">16</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
 </div>
 <div class="section level3">
 <h3 id="applying-commands-to-module-slots">Applying commands to module “slots”<a class="anchor" aria-label="anchor" href="#applying-commands-to-module-slots"></a>
@@ -152,18 +371,199 @@ will be assigned to the specified slot.</p></li>
 <p>A HTML table of slot commands and relevant examples can be displayed
 using the <code>print_methods</code> function, using the
 <code>return_1L_chr = "slot"</code> argument.</p>
-<div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/print_methods.html">print_methods</a></span><span class="op">(</span><span class="va">x</span>,</span>
 <span>              return_1L_chr <span class="op">=</span> <span class="st">"slot"</span>,</span>
 <span>              scroll_width_1L_chr <span class="op">=</span> <span class="st">"100%"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #BBBB00;">!</span> Cannot access release data for repo <span style="color: #0000BB;">"ready4-dev/ready4"</span>.</span></span>
-<span><span class="co">## Check that you have provided a `.token` and that the repo is correctly</span></span>
-<span><span class="co">## specified.</span></span>
-<span><span class="co">## GitHub API error (403): API rate limit exceeded for 3.42.157.132. (But here's</span></span>
-<span><span class="co">## the good news: Authenticated requests get a higher rate limit. Check out the</span></span>
-<span><span class="co">## documentation for more details.)</span></span></code></pre>
-<pre><code><span><span class="co">## methods_tb is NULL</span></span></code></pre>
-<pre><code><span><span class="co">## NULL</span></span></code></pre>
+<div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
+<table class="table table table-hover table-condensed" style="margin-left: auto; margin-right: auto;">
+<thead><tr>
+<th style="text-align:left;">
+Method
+</th>
+<th style="text-align:left;">
+Purpose
+</th>
+<th style="text-align:left;">
+Examples
+</th>
+</tr></thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/authorSlot-methods.html">
+authorSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the author method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/characterizeSlot-methods.html">
+characterizeSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the characterize method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/depictSlot-methods.html">
+depictSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the depict method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/enhanceSlot-methods.html">
+enhanceSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the enhance method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/exhibitSlot-methods.html">
+exhibitSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the exhibit method to a specified slot
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/ingestSlot-methods.html">
+ingestSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the ingest method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/investigateSlot-methods.html">
+investigateSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the investigate method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/manufactureSlot-methods.html">
+manufactureSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the manufacture method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/metamorphoseSlot-methods.html">
+metamorphoseSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the metamorphose method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/procureSlot-methods.html">
+procureSlot </a>
+</td>
+<td style="text-align:left;">
+Retrieve the value stored in a specified slot
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>,
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html" class="external-link">13</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/prognosticateSlot-methods.html">
+prognosticateSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the prognosticate method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/ratifySlot-methods.html">
+ratifySlot </a>
+</td>
+<td style="text-align:left;">
+Apply the ratify method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/reckonSlot-methods.html">
+reckonSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the reckon method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/renewSlot-methods.html">
+renewSlot </a>
+</td>
+<td style="text-align:left;">
+Update the value stored in a specified slot
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>,
+<a href="https://ready4-dev.github.io/ready4use/articles/V_04.html">5</a>
+, <a href="https://ready4-dev.github.io/scorz/articles/V_01.html" class="external-link">13</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/shareSlot-methods.html">
+shareSlot </a>
+</td>
+<td style="text-align:left;">
+Apply the share method to a specified slot
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+</tbody>
+</table>
+</div>
 </div>
 <div class="section level3">
 <h3 id="extended-commands">Extended commands<a class="anchor" aria-label="anchor" href="#extended-commands"></a>
@@ -175,19 +575,74 @@ extension specifying the type of output to be authored by the method. A
 HTML table of the extended generics bundled with <code>ready4</code> can
 be displayed using the <code>print_methods</code> function, using the
 <code>return_1L_chr = "extended"</code> argument.</p>
-<div class="sourceCode" id="cb12"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/print_methods.html">print_methods</a></span><span class="op">(</span><span class="va">x</span>,</span>
 <span>              exclude_mthds_for_chr <span class="op">=</span> <span class="st">"Ready4"</span>,</span>
 <span>              return_1L_chr <span class="op">=</span> <span class="st">"extended"</span>,</span>
 <span>              scroll_width_1L_chr <span class="op">=</span> <span class="st">"100%"</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #BBBB00;">!</span> Cannot access release data for repo <span style="color: #0000BB;">"ready4-dev/ready4"</span>.</span></span>
-<span><span class="co">## Check that you have provided a `.token` and that the repo is correctly</span></span>
-<span><span class="co">## specified.</span></span>
-<span><span class="co">## GitHub API error (403): API rate limit exceeded for 3.42.157.132. (But here's</span></span>
-<span><span class="co">## the good news: Authenticated requests get a higher rate limit. Check out the</span></span>
-<span><span class="co">## documentation for more details.)</span></span></code></pre>
-<pre><code><span><span class="co">## methods_tb is NULL</span></span></code></pre>
-<pre><code><span><span class="co">## NULL</span></span></code></pre>
+<div style="border: 1px solid #ddd; padding: 5px; overflow-x: scroll; width:100%; ">
+<table class="table table table-hover table-condensed" style="margin-left: auto; margin-right: auto;">
+<thead><tr>
+<th style="text-align:left;">
+Method
+</th>
+<th style="text-align:left;">
+Purpose
+</th>
+<th style="text-align:left;">
+Examples
+</th>
+</tr></thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/authorClasses-methods.html">
+authorClasses </a>
+</td>
+<td style="text-align:left;">
+Create and document classes
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/authorData-methods.html">
+authorData </a>
+</td>
+<td style="text-align:left;">
+Create and document datasets
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/authorFunctions-methods.html">
+authorFunctions </a>
+</td>
+<td style="text-align:left;">
+Create and document functions
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4/reference/authorReport-methods.html">
+authorReport </a>
+</td>
+<td style="text-align:left;">
+Create reports
+</td>
+<td style="text-align:left;">
+<a href="https://ready4-dev.github.io/ready4show/articles/V_01.html">1</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
 </div>
 </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
