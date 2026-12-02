@@ -82,13 +82,8 @@ R library development with ready4.
   describing the ready4 prototype software framework;
 
 - The [ready4 prototype software framework
-  website](https://www.ready4-dev.com/);
+  website](https://www.ready4-dev.com/); and
 
 - The [project website of the readyforwhatsnext
   model](https://readyforwhatsnext.com/) that is being developed with
-  the ready4 software framework; and
-
-- A [pre-print
-  manuscript](https://www.medrxiv.org/content/10.1101/2021.07.07.21260129v4)
-  describing a utility mapping study implemented with modules of the
-  readyforwhatsnext model.
+  the ready4 software framework.
