@@ -1,7 +1,8 @@
 ## NOTE reorder modules table - TTU at top currently.
+# devtools::load_all()
 library(ready4)
 library(ready4use)
-library(ready4fun)
+# library(ready4fun)
 X <- Ready4useRepos(gh_repo_1L_chr = "ready4-dev/ready4",
                     gh_tag_1L_chr = "Documentation_0.0")
 Y <- ingest(X)

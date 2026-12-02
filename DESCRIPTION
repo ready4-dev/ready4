@@ -42,6 +42,7 @@ Collate:
     'fn_update.R'
     'fn_validate.R'
     'fn_write.R'
+    'globals.R'
     'grp_generics.R'
     'imp_fns.R'
     'imp_mthds.R'
@@ -94,5 +95,6 @@ Imports:
     tidyRSS,
     tidyselect,
     tools,
-    utils
+    utils,
+    xml2
 Language: en-AU

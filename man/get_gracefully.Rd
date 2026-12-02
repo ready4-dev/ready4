@@ -13,6 +13,8 @@ get_gracefully(
 )
 }
 \arguments{
+\item{url_1L_chr}{Url (a character vector of length one)}
+
 \item{args_ls}{Arguments (a list), Default: NULL}
 
 \item{fn}{Function (a function), Default: readRDS}
@@ -31,7 +33,7 @@ internet connection or the specified resource could not be found.
 
 When fn is readRDS, files are first downloaded to a temporary file
 before being read. This approach is more robust for resources hosted
-on services such as GitHub releases.#' @param url_1L_chr Url (a character vector of length one)
+on services such as GitHub releases.
 }
 \examples{
 \dontshow{if (interactive()) withAutoprint(\{ # examplesIf}

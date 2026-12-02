@@ -557,7 +557,8 @@ get_gh_repos <- function (org_1L_chr)
 #'
 #' When fn is readRDS, files are first downloaded to a temporary file
 #' before being read. This approach is more robust for resources hosted
-#' on services such as GitHub releases.#' @param url_1L_chr Url (a character vector of length one)
+#' on services such as GitHub releases.
+#' @param url_1L_chr Url (a character vector of length one)
 #' @param args_ls Arguments (a list), Default: NULL
 #' @param fn Function (a function), Default: readRDS
 #' @param not_chr_1L_lgl Not character vector (a logical vector of length one), Default: 'NA'
@@ -990,6 +991,7 @@ get_mthd_titles <- function (mthd_nms_chr, pkg_nm_1L_chr = "ready4", path_1L_chr
 #' @importFrom rvest read_html html_elements html_text2
 #' @importFrom stringr str_remove
 #' @importFrom tibble tibble
+#' @importFrom xml2 xml_parent xml_siblings
 #' @examples
 #' \dontrun{
 #' get_pkgdown_classes_tb("ready4use")

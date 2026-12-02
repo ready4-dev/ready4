@@ -7,6 +7,7 @@
 #'
 #' @return invisible(TRUE) if the path is fully valid. Throws an error otherwise.
 #' @keywords internal
+#' @noRd
 validate_slot_path <- function(x, slot_nm_1L_chr) {
 
   slot_path_chr <- strsplit(slot_nm_1L_chr, "@", fixed = TRUE)[[1]]

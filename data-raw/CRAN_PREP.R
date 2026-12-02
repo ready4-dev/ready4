@@ -8,7 +8,7 @@
 
 # Run tests and examples
 devtools::test()
-devtools::run_examples()
+devtools::run_examples() # Likely to fail on local development machine
 # autotest::autotest_package(test = TRUE)
 
 # Check package as CRAN
@@ -16,7 +16,7 @@ rcmdcheck::rcmdcheck(args = c("--no-manual", "--as-cran"))
 # https://www.r-bloggers.com/2019/08/no-visible-binding-for-global-variable/
 # Check content
 # install.packages('checkhelper', repos = 'https://thinkr-open.r-universe.dev')
-checkhelper::find_missing_tags()
+checkhelper::audit_tags()
 # _Check that you let the house clean after the check, examples and tests
 all_files_remaining <- checkhelper::check_clean_userspace()
 all_files_remaining
